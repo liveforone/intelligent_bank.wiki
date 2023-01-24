@@ -1,0 +1,32 @@
+<h1><a href="https://github.com/liveforone/hypermart/wiki">Home<a/></h1>
+
+<h1>🚩프로젝트 소개</h1>
+<ul>
+<li><a href="">들어가며</a></li>
+</ul>
+
+<h1>📃아키텍처 설계</h1>
+<ul>
+<li><a href="">아키텍처 설계 및 이유</a></li>
+</ul>
+
+<h1>🏢도메인별 위키</h1>
+<ul>
+<li><a href="">회원시스템</a></li>
+<li><a href="">계좌시스템</a></li>
+<li><a href="">입급시스템</a></li>
+<li><a href="">출금시스템</a></li>
+<li><a href="">송금시스템</a></li>
+<li><a href="">ATM시스템</a></li>
+<li><a href="">대출시스템</a></li>
+<li><a href="">통계시스템</a></li>
+</ul>
+
+<h1>📂데이터베이스 설계</h1>
+<ul>
+<li><a href="">데이터 베이스 설계 및 원칙</a></li>
+</ul>
+
+<h1>🤦‍♂️나의 고민</h1>
+<ul>
+</ul>
