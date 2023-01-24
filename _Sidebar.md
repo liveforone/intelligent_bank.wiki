@@ -12,7 +12,7 @@
 
 <h1>🏢도메인별 위키</h1>
 <ul>
-<li><a href="">회원시스템</a></li>
+<li><a href="https://github.com/liveforone/intelligent_bank/wiki/%ED%9A%8C%EC%9B%90%EC%8B%9C%EC%8A%A4%ED%85%9C">회원시스템</a></li>
 <li><a href="">계좌시스템</a></li>
 <li><a href="">입급시스템</a></li>
 <li><a href="">출금시스템</a></li>
