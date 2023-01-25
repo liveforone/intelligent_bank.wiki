@@ -19,7 +19,7 @@
 <li><a href="">송금시스템</a></li>
 <li><a href="">ATM시스템</a></li>
 <li><a href="">대출시스템</a></li>
-<li><a href="">통계시스템</a></li>
+<li><a href="">정산시스템</a></li>
 </ul>
 
 <h1>📂데이터베이스 설계</h1>
