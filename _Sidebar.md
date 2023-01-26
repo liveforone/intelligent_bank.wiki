@@ -15,7 +15,6 @@
 <li><a href="https://github.com/liveforone/intelligent_bank/wiki/%ED%9A%8C%EC%9B%90%EC%8B%9C%EC%8A%A4%ED%85%9C">회원시스템</a></li>
 <li><a href="https://github.com/liveforone/intelligent_bank/wiki/%ED%86%B5%EC%9E%A5-%EC%8B%9C%EC%8A%A4%ED%85%9C">통장시스템</a></li>
 <li><a href="">거래내역시스템</a></li>
-<li><a href="">알림시스템</a></li>
 <li><a href="">송금시스템</a></li>
 <li><a href="">ATM시스템</a></li>
 <li><a href="">대출시스템</a></li>
