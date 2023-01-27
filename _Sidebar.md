@@ -17,7 +17,7 @@
 <li><a href="https://github.com/liveforone/intelligent_bank/wiki/%EA%B1%B0%EB%9E%98%EB%82%B4%EC%97%AD-%EC%8B%9C%EC%8A%A4%ED%85%9C">거래내역시스템</a></li>
 <li><a href="https://github.com/liveforone/intelligent_bank/wiki/%EC%86%A1%EA%B8%88-%EC%8B%9C%EC%8A%A4%ED%85%9C">송금시스템</a></li>
 <li><a href="https://github.com/liveforone/intelligent_bank/wiki/ATM-%EC%8B%9C%EC%8A%A4%ED%85%9C">ATM시스템</a></li>
-<li><a href="">정산통계시스템</a></li>
+<li><a href="https://github.com/liveforone/intelligent_bank/wiki/%EC%A0%95%EC%82%B0-%ED%86%B5%EA%B3%84-%EC%8B%9C%EC%8A%A4%ED%85%9C">정산통계시스템</a></li>
 </ul>
 
 <h1>📂데이터베이스 설계</h1>
