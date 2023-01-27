@@ -27,4 +27,5 @@
 
 <h1>🤦‍♂️나의 고민</h1>
 <ul>
+<li><a href="https://github.com/liveforone/intelligent_bank/wiki/%EB%82%A0%EC%A7%9C%EB%A1%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A1%B0%ED%9A%94%ED%95%A0%EA%B9%8C%3F(%EB%B3%B5%EC%9E%A1%ED%95%9C-%EC%A1%B0%EA%B1%B4%EC%A0%88)">날짜로 어떻게 조횔할까?(복잡한 조건절)</a></li>
 </ul>
