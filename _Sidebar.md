@@ -32,5 +32,5 @@
 
 <h1>⛑리팩토링</h1>
 <ul>
-<li><a href="">엔티티를 특정하기 어려운 로직의 단독 리파지토리 만들기</a></li>
+<li><a href="https://github.com/liveforone/intelligent_bank/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%811">리팩토링1</a></li>
 </ul>
